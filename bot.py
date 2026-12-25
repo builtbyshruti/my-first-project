@@ -28,4 +28,4 @@ def getResponseofBot(userQuestion):
     if found:
         return "\n".join(found)
 
-    return "I am not fully programmed yet. I am still being built."
+    return"I don't know this yet. Try asking about: menu, timing, offer, wifi, pay or book."
