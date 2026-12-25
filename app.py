@@ -2,7 +2,7 @@ import streamlit as st
 from bot import getResponseofBot
 
 st.title("Vector: Cafe Chatbot (Demo)")
-
+st.link_button("Give feedback", https://docs.google.com/forms/d/e/1FAIpQLScJo6jUMwc6VbEqA0HlyRDBzrfK0OeVisff7giPLsvBrLb5RQ/viewform?usp=header)
 name = st.text_input("Enter your name")
 if name:
     st.write("Hello", name)
