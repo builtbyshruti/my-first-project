@@ -26,8 +26,7 @@ def getResponseofBot(userQuestion):
         if eachkey in userQuestion:
             found.append(responses[eachkey])
 
-
-if found:
+    if found:
         return "\n".join(found)
 
     return "I don't know this yet. Try asking about: menu, timing, offer, wifi, pay or book."
