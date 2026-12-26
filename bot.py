@@ -15,6 +15,7 @@ responses = {
     "who are you": "I am Vector, a smart cafe chatbot made with Python.",
     "what can you do": "I can answer questions about our cafe.",
     "bye": "Goodbye!",
+    "parking": "Yes, parking is available.",
 }
 
 def getResponseofBot(userQuestion):
